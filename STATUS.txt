@@ -1,0 +1,12 @@
+STATUS: CLOUD BUILD SCAFFOLD PREPARED
+
+Included:
+- GitHub Actions workflow for Rust nightly + rust-src
+- Official cargo-mhgu-forge installation
+- Official cargo forge new / cargo forge build --release invocation
+- Original Zenitsu Thunder LS v1.2 C source retained under legacy-c/
+
+NOT DONE:
+- C source is not yet integrated into the generated Forge plugin lifecycle
+- Workflow artifact is an empty starter NRO, not a functioning Zenitsu Thunder LS effect plugin
+- No Nintendo Switch runtime validation
